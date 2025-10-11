@@ -8,7 +8,7 @@ import Campus from './Components/Campus/Campus'
 import TESTIMONIALS from './Components/TESTIMONIALS/TESTIMONIALS'
 import Contact from './Components/Contact/Contact'
 import Footer from './Components/Footer/Footer'
-import VideoPlayer from './Components/videoPlayer/videoPlayer'
+import VideoPlayer from './Components/VideoPlayer/VideoPlayer'
 
 const App = () => {
   const[playState, setplayState] = useState(false);
